@@ -1,3 +1,9 @@
+[![make.fun](https://make.fun/badge/desk-spec-rego-20261211.svg)](https://make.fun/bounty/desk-spec-rego-20261211)
+[![rank](https://make.fun/badge/desk-spec-rego-20261211/Fahmibae-goks/makefun-desk-spec-rego-entry/rank.svg)](https://make.fun/bounty/desk-spec-rego-20261211)
+[![reward](https://make.fun/badge/desk-spec-rego-20261211/Fahmibae-goks/makefun-desk-spec-rego-entry/reward.svg)](https://make.fun/bounty/desk-spec-rego-20261211)
+
+Entry for the [Rego in JavaScript desk round on make.fun](https://make.fun/bounty/desk-spec-rego-20261211).
+
 # The Rego in JavaScript desk: a round's entry
 
 This is the whole entry for a round of the spec-rego build on make.fun: one file, `DESK.json`, naming the campaign the
